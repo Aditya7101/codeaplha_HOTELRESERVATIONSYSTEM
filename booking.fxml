@@ -1,0 +1,14 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml" fx:controller="application.BookingController">
+    <children>
+        <VBox alignment="CENTER" spacing="15.0" AnchorPane.topAnchor="50.0" AnchorPane.leftAnchor="50.0">
+            <Label fx:id="hotelNameLabel" text="OYO Premium Room"/>
+            <Button fx:id="confirmBookingButton" text="Confirm Booking" onAction="#handleBooking"/>
+        </VBox>
+    </children>
+</AnchorPane>

@@ -1,0 +1,19 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml" fx:controller="application.DashboardController">
+    <top>
+        <ToolBar>
+            <Button text="Logout" onAction="#handleLogout"/>
+        </ToolBar>
+    </top>
+    <center>
+        <VBox alignment="CENTER" spacing="20.0">
+            <Label text="Welcome to the Dashboard"/>
+            <Button text="Book Now" onAction="#handleBookNow"/>
+        </VBox>
+    </center>
+</BorderPane>
